@@ -1,0 +1,86 @@
+body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-variant: small-caps;
+    background-color: rgb(230, 216, 216);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    margin-top: 200px;
+    background-color:rgb(238, 246, 226);
+    padding: 20px 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+}
+
+#input {
+    width: 280px;
+    padding: 20px;
+    font-size: 16px;
+    border: 1px solid #cccbcb;
+    border-radius: 5px;
+}
+
+#btn {
+    padding: 10px 15px;
+    width: 20%;
+    margin-left: 10px;
+    border: none;
+    background-color:green;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn:hover {
+    background-color: darkcyan;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    background-color: rgb(249, 249, 249);
+    margin-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+li:hover {
+    background-color: rgb(224, 224, 224);
+}
+
+li button {
+    border: none;
+    background-color:red;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+li button:hover {
+    background-color: darkred;
+}
